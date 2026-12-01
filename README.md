@@ -59,7 +59,7 @@ Na telefonie: otwórz adres → menu przeglądarki → „Dodaj do ekranu głów
 - Brak synchronizacji w czasie rzeczywistym — scalanie ręczne przez pliki sesji. Brak logowania i ról (aplikacja działa lokalnie, jeden użytkownik na urządzeniu).
 - Dane są w pamięci przeglądarki: jej wyczyszczenie je kasuje (aplikacja prosi o trwały magazyn, ale to przeglądarka decyduje). Zapisuj wynik na koniec dnia.
 - Testy dotyczą logiki i przepływu w Chromium. Nie testowałem na prawdziwym telefonie, w Safari ani skanowania kamerą z prawdziwymi kodami.
-- Biblioteka ExcelJS (4.4.0) ma duże drzewo zależności; `npm audit` uruchamia CI — przed publikacją sprawdź jego wynik.
+- Biblioteka ExcelJS (4.4.0) ma duże drzewo zależności; CI uruchamia npm audit, a Dependabot pilnuje aktualizacji.
 
 ## English summary
 
