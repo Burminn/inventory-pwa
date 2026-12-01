@@ -1,5 +1,5 @@
 # Inwentaryzacja PWA
-
+[![CI](https://github.com/Burminn/inventory-pwa/actions/workflows/ci.yml/badge.svg)](https://github.com/Burminn/inventory-pwa/actions/workflows/ci.yml)
 > **Status: prototyp (druga iteracja).** Pierwsza wersja była aplikacją Android w Capacitorze na jeden konkretny arkusz firmowy.
 > Ta jest przepisana na **PWA** (instaluje się z przeglądarki, działa offline), działa na **dowolnym arkuszu** — kolumny wskazuje użytkownik —
 > i nie zawiera żadnych danych firmowych. Lista braków: [Znane ograniczenia](#znane-ograniczenia).
